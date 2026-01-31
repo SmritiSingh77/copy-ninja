@@ -1,0 +1,7 @@
+{
+  "name": "The Copy Ninja Portfolio",
+  "description": "A dark, professional frontend developer portfolio inspired by Kakashi Hatake, featuring a Gemini-powered Sensei chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
